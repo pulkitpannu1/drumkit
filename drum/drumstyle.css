@@ -1,0 +1,73 @@
+body {
+    
+    background-color: #A76A6A;
+    text-align: center;
+    font-family: cursive;
+}
+
+#title {
+    font-size: 5rem;
+    color: #e8ffff;
+    text-shadow: 4px 4px #db0a5b;
+    margin-top: 70px;
+}
+
+.set {
+    margin: 8% auto;
+}
+
+.drum {
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+    margin: 10px;
+    border: 10px solid #404b69;
+    border-radius: 20px;
+    font-size: 60px;
+    font-weight: 900;
+    color: #000000;
+    text-shadow: 2px 2px #ffffff;
+    background-color: white;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+}
+
+
+
+.w {
+    background-image: url("/day17/drum/images/crash\ \(1\).png");
+}
+
+.a {
+    background-image: url("/day17/drum/images/kick\ \(1\).png");
+}
+
+.s {
+    background-image: url("/day17/drum/images/snare\ \(1\).png");
+}
+
+.d {
+    background-image: url("/day17/drum/images/tom1\ \(1\).png");
+}
+
+.j {
+    background-image: url("/day17/drum/images/tom2\ \(1\).png");
+}
+
+.k {
+    background-image: url("/day17/drum/images/tom3.png");
+}
+
+.l {
+    background-image: url("/day17/drum/images/tom4\ \(1\).png");
+}
+
+.drum:hover {
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+
+.drum:active {
+    transform: scale(0.95);
+}
